@@ -1,0 +1,36 @@
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tooling / caches
+.cache/
+.parcel-cache/
+coverage/
+.turbo/
+.vercel/
+.sass-cache/
+
+# Misc
+*.env
+*.local
